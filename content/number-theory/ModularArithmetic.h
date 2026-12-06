@@ -11,20 +11,20 @@
 #include "euclid.h"
 
 const ll mod = 17; // change to something else
-struct Mod {
+struct mint {
 	ll x;
-	Mod(ll xx = 0) : x(xx) {}
-	Mod operator+(Mod b) const { return Mod((x + b.x) % mod); }
-	Mod operator-(Mod b) const { return Mod((x - b.x + mod) % mod); }
-	Mod operator*(Mod b) const { return Mod((x * b.x) % mod); }
-	Mod operator/(Mod b) const { return *this * invert(b); }
-	Mod invert(Mod a) const {
+	mint(ll xx = 0) : x(xx) {}
+	mint operator+(mint b) const { return mint((x + b.x) % mod); }
+	mint operator-(mint b) const { return mint((x - b.x + mod) % mod); }
+	mint operator*(mint b) const { return mint((x * b.x) % mod); }
+	mint operator/(mint b) const { return *this * invert(b); }
+	mint invert(mint a) const {
 		ll x, y, g = euclid(a.x, mod, x, y);
-		assert(g == 1); return Mod((x + mod) % mod);
+		assert(g == 1); return mint((x + mod) % mod);
 	}
-	Mod operator^(ll e) const {
-		if (!e) return Mod(1);
-		Mod r = *this ^ (e / 2); r = r * r;
+	mint operator^(ll e) const {
+		if (!e) return mint(1);
+		mint r = *this ^ (e / 2); r = r * r;
 		return e&1 ? *this * r : r;
 	}
 };
