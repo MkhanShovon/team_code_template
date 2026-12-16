@@ -8,7 +8,7 @@
  *  A.d = {{{{1,2,3}}, {{4,5,6}}, {{7,8,9}}}};
  *  array<int, 3> vec = {1,2,3};
  *  vec = (A^N) * vec;
- *  For mod arithmetic use a Mod type (see ModularArithmetic) as T.
+ *  For mod use T = mint.
  * Status: tested
  */
 #pragma once

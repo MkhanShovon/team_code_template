@@ -10,7 +10,8 @@
  * Usage: PST t(n); vll root{0};
  *  for (int x : a) root.push_back(t.upd(root.back(), x, 1));
  *  t.kth(root[l], root[r], k); t.query(root[r], L, R) - t.query(root[l], L, R);
- * Time: O(\log N) per operation, O(\log N) new nodes per update.
+ * Time: O(\log N) per operation
+ * Memory: O(\log N) new nodes per upd
  * Status: stress-tested
  */
 #pragma once

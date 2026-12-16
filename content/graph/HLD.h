@@ -13,7 +13,8 @@
  * ST is any LazySeg; queryPath uses max (match identity -1e9 to iq).
  * Usage: auto cq=[](int a,int b){return max(a,b);};
  *  auto cu=[](int a,int b){return a+b;}; auto au=[](int a,int b,int){return a+b;};
- *  using ST = LazySeg<int,int,decltype(cq),decltype(cu),decltype(au)>;
+ *  using ST = LazySeg<int,int,decltype(cq),
+ *    decltype(cu),decltype(au)>;
  *  ST seg(N, -1e9, 0, cq, cu, au, vector<int>(N)); HLD<false, ST> hld(adj, \&seg);
  *  // pass a vector or leaves start at the identity -1e9
  * Time: O((\log N)^2)

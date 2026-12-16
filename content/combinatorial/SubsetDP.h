@@ -5,7 +5,8 @@
  * Description: SOS DP (zeta transform) on $2^K$ masks, len(f) = $2^K$.
  * sosSub: f[m] = sum of f[s] over submasks s of m. sosSup: over supermasks.
  * inv = true gives the inverse (Mobius) transform. Under a modulus, reduce
- * after each step. E.g. # of i with a[i] \& x = 0 is sub[~x \& (2^K-1)] of freq.
+ * after each step. E.g. count of i with a[i] \& x = 0 is
+ * sub[$\sim$x \& $(2^K-1)$] of freq (freq[v] = how many a[i] = v).
  * Time: O(K 2^K)
  * Status: tested
  */

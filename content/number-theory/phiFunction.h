@@ -10,6 +10,9 @@
  *
  * $\sum_{d|n} \phi(d) = n$, $\sum_{1\leq k \leq n, \gcd(k,n)=1} k = n \phi(n)/2, n>1$
  *
+ * $\sum_{i=1}^{n} \gcd(n,i) = \sum_{d|n} d \cdot \phi(n/d)$, \quad
+ * $\sum_{i=1}^{n} \mathrm{lcm}(n,i) = \frac{n}{2} \big(1 + \sum_{d|n} d \cdot \phi(d)\big)$
+ *
  * \textbf{Euler's thm}: $a,n$ coprime $\Rightarrow a^{\phi(n)} \equiv 1 \pmod{n}$.
  *
  * \textbf{Fermat's little thm}: $p$ prime $\Rightarrow a^{p-1} \equiv 1 \pmod{p}$ $\forall a$.

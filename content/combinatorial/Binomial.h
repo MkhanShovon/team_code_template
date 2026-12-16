@@ -5,7 +5,7 @@
  * Description: nCr modulo a prime via factorials; lucas() for huge n, k
  * (when n $\geq$ mod). combExact: exact nCr while it fits in ll.
  * $\binom{n}{k}$ is odd iff $k \,\&\, n = k$.
- * Time: O(N) preprocessing, O(1) per C, O(\log_p N) per lucas.
+ * Time: O(N) precompute, O(1) per C, O(\log_p N) lucas
  * Status: tested
  */
 #pragma once

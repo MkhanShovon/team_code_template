@@ -5,9 +5,10 @@
  * Description: O(N) Suffix Array construction using SA-IS (Induced Sorting).
  *  Builds Suffix Array (p), Inverse SA (pos), LCP array (lcp) using Kasai, 
  *  and Sparse Table (st) for RMQ. 
- *  Includes O(1) lexicographical substring compare `comp_sub`, O(log N) internal 
- *  pattern occurrence `find_occ`, and O(|P| log N) pattern search `find_pat`.
- * Time: O(N) for SA & LCP, O(N log N) for Sparse Table, O(1) RMQ.
+ *  Includes O(1) lexicographical substring compare \texttt{comp\_sub}, O(log N)
+ *  internal pattern occurrence \texttt{find\_occ}, and O($|P|$ log N) pattern
+ *  search \texttt{find\_pat}.
+ * Time: O(N \log N) build, O(1) per LCP query
  * Status: stress-tested a bit
  */
 #pragma once

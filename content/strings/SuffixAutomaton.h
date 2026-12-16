@@ -5,7 +5,7 @@
  * Description: Suffix automaton of s. A state = set of substrings with the
  * same end-positions; len = longest one, link = suffix link, firstpos = end
  * (1-indexed) of first occurrence. Walk nx from 0 to find a pattern p;
- * then cnt(u) = \#occurrences, first start = firstpos - |p|.
+ * then cnt(u) = \#occurrences, first start = firstpos - $|p|$.
  * dist() = \#distinct substrings, kth(k) = k-th (1-indexed) distinct
  * substring in lexicographic order, lcs(w) = longest common substring.
  * Usage: SuffixAutomaton sa(s);

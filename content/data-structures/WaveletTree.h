@@ -9,7 +9,7 @@
  * (negatives fine). The constructor reorders the vector, so build from a copy.
  * Usage: vll a = {1, 2, 1, 3, 5}, b = a; WT t(vr(b), -1e9, 1e9);
  * t.kth(1, 5, 3) = 2, t.LTE(2, 4, 2) = 2, t.count(1, 5, 1) = 2
- * Time: O(\log(hi - lo)) per query, O(N \log(hi - lo)) build and memory
+ * Time: O(\log V) per query, O(N \log V) build, V = hi - lo
  * Status: tested
  */
 #pragma once
