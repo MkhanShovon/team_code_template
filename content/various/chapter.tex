@@ -21,6 +21,10 @@
 			\item Josephus (every $k$-th dies, 0-indexed survivor): $J(1)=0$, $J(n)=(J(n-1)+k) \bmod n$; for $k=2$: $2(n-2^{\lfloor\log_2 n\rfloor})$.
 			\item Inversions: \texttt{oset}, add \verb@i - t.order_of_key(a[i])@ before inserting \texttt{a[i]}.
 			\item Nested ranges: sort by $(l\uparrow, r\downarrow)$; range $i$ is contained in an earlier one iff $r_i \le \max r_{<i}$.
+			\item Custom comparator: \verb@auto cmp = [](const T& a,@ \verb@const T& b) { return a.val > b.val; };@
+			then \verb@set<T, decltype(cmp)> st;@ (largest first; equal \texttt{val} = duplicate, dropped: add a tie-breaker)
+			and \verb@priority_queue<T, vector<T>,@ \verb@decltype(cmp)> pq;@ (smallest on top).
+			Before C++20 pass it in: \verb@st(cmp)@, \verb@pq(cmp)@.
 		\end{itemize}
 
 \section{Dynamic programming}
