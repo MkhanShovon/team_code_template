@@ -13,7 +13,7 @@
 const ll mod = 17; // change to something else
 struct mint {
 	ll x;
-	mint(ll xx = 0) : x(xx) {}
+	mint(ll xx = 0) : x(xx % mod) {}
 	mint operator+(mint b) const { return mint((x + b.x) % mod); }
 	mint operator-(mint b) const { return mint((x - b.x + mod) % mod); }
 	mint operator*(mint b) const { return mint((x * b.x) % mod); }
